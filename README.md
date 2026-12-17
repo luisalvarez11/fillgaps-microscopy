@@ -6,7 +6,7 @@ One model for two challenges of the 2026 ML for Microscopy hackathon:
 - **1.27 Trust the Fill**: return a mean and a standard deviation for every missing pixel, scored on a hidden-truth server (CRPS, calibration error, 90 % coverage, σ–error correlation).
 
 Video (challenge 1.2): https://youtu.be/SZJRj139XU8 . Write-up: https://drive.google.com/file/d/1uONIuLF3vyDNJC1fbluBQKGb-9NbElJq/view?usp=sharing
-Video (challenge 1.27):                             . Write-up: 
+Video (challenge 1.27): https://youtu.be/jtpc2xprkYQ . Write-up: 
 
 ## Method in short
 
